@@ -37,7 +37,6 @@ checkpoints/
 runs/
 outputs/
 logs/
-models/
 saved_models/
 wandb/
 tensorboard/
